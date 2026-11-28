@@ -1,0 +1,8 @@
+* text=auto
+*.ps text eol=crlf
+*.ltx text eol=crlf
+*.script text eol=crlf
+*.xml text eol=crlf
+*.dds binary
+*.ogf binary
+*.ogg binary
